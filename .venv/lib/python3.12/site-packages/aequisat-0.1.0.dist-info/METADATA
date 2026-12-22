@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: aequisat
+Version: 0.1.0
+Summary: AequiSat: Non-predatory Bitcoin L2 clearing layer and So Long Sucker PoC
+Requires-Python: >=3.11
+License-File: LICENSE
+Requires-Dist: coincurve>=20.0.0
+Requires-Dist: pydantic>=2.7.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Dynamic: license-file
